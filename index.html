@@ -1,0 +1,17 @@
+---
+layout: default
+title: Начало
+---
+<section class="hero">
+<div class="imprint" aria-hidden="true"></div>
+<div class="copy">
+<h1>{{ site.title | escape }}</h1>
+<p class="intro">Вино с грозде от собственото лозе в Дунавската равнина.</p>
+</div>
+</section>
+<section class="notes" id="wines"><h2>Вината</h2><div>
+{% assign batches = site.batches | sort: 'number' | reverse %}
+{% for batch in batches %}
+<a class="row" href="{{ batch.url | relative_url }}"><span class="small">№ {{ batch.number }} · {{ batch.year }}</span><strong>{{ batch.title }}</strong><span>За виното ›</span></a>
+{% endfor %}
+</div></section>

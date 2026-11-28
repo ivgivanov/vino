@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<section class="hero">
+<div class="imprint" aria-hidden="true"></div>
+<div class="copy"><p class="small">Партида № {{ page.number }}</p>
+<h1>{{ page.title }}</h1>
+<p class="small">Реколта {{ page.year }}{% if page.volume %} <span> / </span> {{ page.volume }}{% endif %}</p></div>
+</section>
+<section class="notes"><h2>За тази бутилка</h2><div class="story">{{ content }}</div></section>

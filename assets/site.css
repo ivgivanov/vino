@@ -1,0 +1,39 @@
+:root { background:#f5efe5; color:#312a28; font-family:Inter,Arial,sans-serif; }
+* { box-sizing:border-box; }
+body { max-width:80rem; margin:auto; padding:0 clamp(1.25rem,6vw,6rem) 4rem; }
+header,.row { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+header { padding:1.5rem 0; border-bottom:1px solid #c9bfb3; }
+a { color:inherit; }
+.brand { font-weight:650; text-decoration:none; font-size:1.25rem; letter-spacing:-.045em; }
+.copy span { color:#893d4c; }
+.small { font: .875rem/1.6 'IBM Plex Mono',monospace; letter-spacing:.05em; }
+.hero { isolation:isolate; position:relative; display:grid; align-items:center; min-height:clamp(23rem,44vw,34rem); overflow:hidden; }
+.imprint { position:absolute; z-index:-1; right:-1%; top:4%; width:min(48%,30rem); aspect-ratio:1; background:url(ring.png) center/contain no-repeat; }
+.copy { position:relative; max-width:85%; }
+h1,h2,p { margin:0; }
+h1 { font-weight:450; font-size:clamp(2.75rem,7.8vw,7rem); letter-spacing:-.065em; line-height:1.06; margin:.25em 0; }
+.intro,.story { font-size:clamp(1.1rem,2vw,1.45rem); line-height:1.55; }
+.intro { max-width:31ch; }
+.notes { display:grid; grid-template-columns:1fr 2fr; border-top:1px solid #a89b8e; padding-top:1.6rem; gap:1rem; }
+h2 { font-size:1.2rem; font-weight:550; }
+.story { max-width:48ch; }
+.story p+p { margin-top:1em; }
+.row { flex-wrap:wrap; padding:.4rem 0 1.4rem; border-bottom:1px solid #c9bfb3; text-decoration:none; }
+.row strong { font-size:1.5rem; font-weight:500; }
+.row:hover strong,.brand:hover { text-decoration:underline; }
+@media(max-width:42rem) {
+ .hero {
+  min-height:0;
+  grid-template-areas:"copy imprint";
+  grid-template-columns:minmax(0,1fr) min(36%,12rem);
+  gap:.75rem;
+  padding:2.5rem 0;
+ }
+ .imprint { grid-area:imprint; position:static; width:100%; }
+ .copy { grid-area:copy; max-width:100%; overflow-wrap:anywhere; }
+ .hero .small { text-wrap:balance; }
+ .hero h1 { font-size:clamp(2rem,10vw,3.25rem); }
+ .notes { grid-template-columns:1fr; }
+ .row { display:grid; grid-template-columns:1fr auto; }
+ .row .small { grid-column:1/-1; }
+}

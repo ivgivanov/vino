@@ -1,0 +1,11 @@
+title: Винен дневник
+collections:
+  batches:
+    output: true
+defaults:
+  - scope:
+      type: batches
+      path: ""
+    values:
+      layout: batch
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
